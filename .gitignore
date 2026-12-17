@@ -1,0 +1,4 @@
+tests/*.exe
+tests/*.png
+tests/*.ini
+tests/*.tmp
